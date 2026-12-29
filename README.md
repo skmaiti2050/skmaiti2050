@@ -4,7 +4,7 @@
 
 I build production-ready applications where clean APIs, reliable data models, and intuitive user interfaces work together seamlessly.
 
-[Explore my Portfolio →](https://sujitmaiti.cv) • [View Résumé PDF](https://sujitmaiti.cv/assets/resume.pdf) • [Connect on LinkedIn](https://linkedin.com/in/skmaiti2050)
+[Explore my Portfolio →](https://sujitmaiti.me) • [View Résumé PDF](https://sujitmaiti.me/assets/resume.pdf) • [Connect on LinkedIn](https://linkedin.com/in/skmaiti2050)
 
 ---
 
@@ -40,21 +40,21 @@ I build production-ready applications where clean APIs, reliable data models, an
 **Engineering Signature**  
 _Comprehensive metrics on my professional output, collaboration impact, and coding velocity._
 <br>
-<img src="https://sujitmaiti.cv/api/stats" alt="Engineering Signature" width="450" />
+<img src="https://sujitmaiti.me/api/stats" alt="Engineering Signature" width="450" />
 
 **Project Spotlight**  
 _A live pulse on my top original repositories, highlighting technical stack and engagement._
 <br>
-<img src="https://sujitmaiti.cv/api/projects" alt="Project Spotlight" width="450" />
+<img src="https://sujitmaiti.me/api/projects" alt="Project Spotlight" width="450" />
 
 **Weekly Coding Velocity**  
 _Daily distribution of coding activity over the last 365 days—consistency is the foundation._
 <br>
-<img src="https://sujitmaiti.cv/api/habits" alt="Weekly Velocity" width="450" />
+<img src="https://sujitmaiti.me/api/habits" alt="Weekly Velocity" width="450" />
 
 ---
 
 ## 📩 Let's Build Something
 
 I'm currently **available for new roles and collaborations**.  
-Reach out at [hello@sujitmaiti.cv](mailto:hello@sujitmaiti.cv)
+Reach out at [hello@sujitmaiti.me](mailto:hello@sujitmaiti.me)
